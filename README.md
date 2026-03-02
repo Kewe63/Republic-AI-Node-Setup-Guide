@@ -21,7 +21,7 @@
 
 ## About Republic
 
-Republic is a decentralized AI compute network that uses blockchain technology to coordinate and verify computational tasks. Node operators contribute compute resources and earn points through the [Republic Portal](https://points.republicai.io/?ref=63F949).
+Republic is a decentralized AI compute network that uses blockchain technology to coordinate and verify computational tasks. Node operators contribute compute resources and earn points through the [Republic Portal](https://points.republicai.io/?ref=ED1206).
 
 > **Note:** GPU is **optional** but provides better points on the portal.
 
@@ -119,7 +119,7 @@ nvidia-smi
 
 ### 1. Register on Republic Portal
 
-Go to [https://points.republicai.io/?ref=63F949](https://points.republicai.io/?ref=63F949) and create an account. After registration, you will receive an **API Key** from your dashboard.
+Go to [https://points.republicai.io/?ref=ED1206](https://points.republicai.io/?ref=ED1206) and create an account. After registration, you will receive an **API Key** from your dashboard.
 
 ### 2. Clone the Repository
 
@@ -172,7 +172,7 @@ docker-compose logs -f
 
 ## Register & Connect Your Node
 
-After starting the node, go to your [Republic Dashboard](https://points.republicai.io/?ref=63F949) and:
+After starting the node, go to your [Republic Dashboard](https://points.republicai.io/?ref=ED1206) and:
 
 1. Navigate to **My Nodes**
 2. Click **Add Node**
@@ -294,7 +294,7 @@ sudo systemctl restart docker
 
 ## Community & Support
 
-- **Portal:** [https://points.republicai.io/?ref=63F949](https://points.republicai.io/?ref=63F949)
+- **Portal:** [https://points.republicai.io/?ref=ED1206](https://points.republicai.io/?ref=ED1206)
 - **Twitter/X:** [@RepublicAI](https://twitter.com/republicai)
 - **Discord:** [Republic Discord](https://discord.gg/republicai)
 - **Telegram:** [Republic Telegram](https://t.me/republicai)
